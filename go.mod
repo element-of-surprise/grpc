@@ -21,7 +21,6 @@ require (
 )
 
 require (
-	github.com/Azure/retry v0.0.0-20260629192600-3a6893b45f6d // indirect
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
