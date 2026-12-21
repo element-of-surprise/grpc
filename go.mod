@@ -6,7 +6,7 @@ require (
 	github.com/CAFxX/httpcompression v0.0.9
 	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
-	github.com/gostdlib/base v0.0.0-20261221195325-d23567944938
+	github.com/gostdlib/base v0.0.0-20261221222214-2f16e341f414
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
 	github.com/kylelemons/godebug v1.1.0
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.73.0
@@ -21,7 +21,6 @@ require (
 )
 
 require (
-	github.com/Azure/retry v0.0.0-20260629192600-3a6893b45f6d // indirect
 	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
