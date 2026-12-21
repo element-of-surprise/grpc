@@ -6,7 +6,7 @@ require (
 	github.com/CAFxX/httpcompression v0.0.9
 	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
-	github.com/gostdlib/base v0.0.0-20261221195325-d23567944938
+	github.com/gostdlib/base v0.0.0-20261221222214-2f16e341f414
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0
 	github.com/kylelemons/godebug v1.1.0
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.73.0
